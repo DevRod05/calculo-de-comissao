@@ -1,0 +1,24 @@
+{
+  "name": "Calculadoras TOP RB",
+  "short_name": "Calc TOP RB",
+  "description": "Calculadora de comissão, hora extra, instalações e descontos",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#0a2351",
+  "theme_color": "#0a2351",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
